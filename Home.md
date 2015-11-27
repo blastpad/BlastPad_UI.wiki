@@ -4,7 +4,7 @@ BlastPad UI is a lightweight CSS front-end framework without the bloat.
 Include only what you need, leave what you don't.  
  
 
-# Getting Started
+## Getting Started
 
 To start using BlastPad UI, include the following in the `<head>` of your HTML document. This will include the BlastPad UI CSS file in your document.  
 
@@ -13,7 +13,7 @@ To start using BlastPad UI, include the following in the `<head>` of your HTML d
 
 
 
-# Self-hosted
+### Self-hosted
 
 If you want to self-host the code instead of linking to it, you can download the code from GitHub.
 Unzip the file and place it in your project directory. Then in the head of your HTML document, add the following code, replacing the phrase "yourfilepath" with the link to where you placed the blastpad_ui.min.css file.   
@@ -23,11 +23,11 @@ Unzip the file and place it in your project directory. Then in the head of your 
 
 
 
-# Documentation
+## Documentation
 
 Please check out our official documentation at http://blastpad.co/ui/beta/documentation/  
 
 
-# Examples
+## Examples
 
 See the examples at http://blastpad.co/ui/example/ to help you get started.  
