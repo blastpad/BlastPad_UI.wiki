@@ -6,7 +6,7 @@ Include only what you need, leave what you don't.
 
 # Getting Started
 
-To start using BlastPad UI, include the following in the <head> of your HTML document. This will include the BlastPad UI CSS file in your document.  
+To start using BlastPad UI, include the following in the `<head>` of your HTML document. This will include the BlastPad UI CSS file in your document.  
 
 
 `<link href="http://blastpad.co/ui/beta/vendor/blastpad_ui/asset/css/blastpad_ui.min.css" rel="stylesheet" type="text/css" />`
