@@ -11,7 +11,9 @@ If you are starting a new project, just copy and paste this basic starter templa
 ## Starter Template
 
 `<!DOCTYPE html>
+
 <html lang="en">
+
 <head>
 	<meta charset="UTF-8" />
 	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
@@ -43,16 +45,14 @@ If you are starting a new project, just copy and paste this basic starter templa
 You can view a working demo of the boilerplate example here.
 http://blastpad.co/ui/release/beta/vendor/blastpad_ui/example/boilerplate/
 
-BlastPad UI Link
-
-If you already have an existing file, just add the following code between the <head> and </head> of your HTML document. This will include the BlastPad UI CSS stylesheet in your document.
+If you already have an existing file, just add the following code between the `<head>` and `</head>` of your HTML document. This will include the BlastPad UI CSS stylesheet in your document.
 
 `<link href="http://blastpad.co/ui/release/beta/vendor/blastpad_ui/asset/module/css/blastpad_ui.min.css" rel="stylesheet" type="text/css" />`
 
 ## Self-hosted
 
 If you prefer to self-host the BlastPad UI code instead of linking to it, you can download the code from GitHub.
-Unzip the file and place it in your project directory. Then between the <head> and </head> of your HTML document, add the following code, replacing the phrase "yourfilepath" with the link to where you placed the blastpad_ui.min.css file.
+Unzip the file and place it in your project directory. Then between the `<head>` and `</head>` of your HTML document, add the following code, replacing the phrase "yourfilepath" with the link to where you placed the blastpad_ui.min.css file.
 
 `<link href="http://yourfilepath/vendor/blastpad_ui/asset/css/blastpad_ui.min.css" rel="stylesheet" type="text/css" />`
 
