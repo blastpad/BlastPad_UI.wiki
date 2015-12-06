@@ -10,7 +10,7 @@ If you are starting a new project, just copy and paste this basic starter templa
 
 ## Starter Template
 
-	`<!DOCTYPE html>
+	<!DOCTYPE html>
 	<html lang="en">
 	<head>
 		<meta charset="UTF-8" />
@@ -38,7 +38,7 @@ If you are starting a new project, just copy and paste this basic starter templa
 			<!-- End of custom content. -->
 		</div><!-- End of bp_container div. -->
 	</body>
-	</html>`
+	</html>
 
 You can view a working demo of the boilerplate example here.
 http://blastpad.co/ui/release/beta/vendor/blastpad_ui/example/boilerplate/
