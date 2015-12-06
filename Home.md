@@ -11,9 +11,7 @@ If you are starting a new project, just copy and paste this basic starter templa
 ## Starter Template
 
 `<!DOCTYPE html>
-
 <html lang="en">
-
 <head>
 	<meta charset="UTF-8" />
 	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
