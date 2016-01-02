@@ -1,28 +1,20 @@
 ## BlastPad UI Coding Conventions
 
-- lowercase
+- Lowercase - Everything is lowercase.
 
-Everything is lowercase.
+- Underscores - Use underscores to separate words.
 
-- underscores
+- Prefix - Each class is named with the bp_ prefix.
 
-Use underscores to separate words.
+- Classes - Style only classes, no ids.
 
-- prefix
+- Units - Ems are recommended for most sizes.  Otherwise, percent can be used.
 
-Each class is named with the bp_ prefix.
+- Tabs - Use tabs to indent.
 
-- classes
+- Space - Use space liberally to make code easy to read.
 
-Use only classes, no ids.
-
-- units
-
-Ems are recommended for most sizes.  Otherwise, percent can be used.
-
-- tabs
-
-
+- Alphabetical - Arrange attributes of CSS styles alphabetically.
 
 ### Example:
 
