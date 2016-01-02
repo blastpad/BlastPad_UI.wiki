@@ -1,0 +1,17 @@
+BlastPad UI is a lightweight and modular CSS front-end framework.
+
+BlastPad UI is created purely in HTML and CSS.  
+
+
+## Philosophy
+
+BlastPad UI is divided into modules so that you can use just the module that you need.
+
+
+## BlastPad
+
+BlastPad UI is the front-end framework for BlastPad, a website builder for creating one-page sites.
+http://blastpad.co/
+https://github.com/blastpad/BlastPad
+
+BlastPad works by mix-and-matching BlastPad UI styles.
