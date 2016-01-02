@@ -26,9 +26,9 @@ Ems are recommended for most sizes.  Otherwise, percent can be used.
 
 ### Example:
 
-`.bp_small_square {
-	height: 10em;
-	width: 10em;
-}`
+`    .bp_small_square {
+    	height: 10em;
+    	width: 10em;
+    }`
 
 
