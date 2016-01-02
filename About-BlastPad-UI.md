@@ -5,6 +5,16 @@ It is created purely in HTML and CSS (no JavaScript or other frameworks/librarie
 
 ### Philosophy
 
+#### Simplicity
+The simplest solution is usually the best one.  
+
+#### Reusable
+CSS styles are intended to be reusable in different contexts.
+
+#### Semantic
+Names are semantic and self-documenting.
+
+#### Modular
 BlastPad UI is divided into modules so that you can use just the module that you need.
 
 
