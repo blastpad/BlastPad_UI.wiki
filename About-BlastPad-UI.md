@@ -21,7 +21,9 @@ BlastPad UI is divided into modules so that you can use just the module that you
 ### BlastPad
 
 BlastPad UI is part of the bigger BlastPad project.  BlastPad is an open-source website builder for creating one-page sites.
-http://blastpad.co/
-https://github.com/blastpad/BlastPad
+
+Official site: http://blastpad.co/
+
+GitHub repository: https://github.com/blastpad/BlastPad
 
 BlastPad works by mix-and-matching BlastPad UI styles.
