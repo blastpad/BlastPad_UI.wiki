@@ -41,18 +41,18 @@ If you are starting a new project, just copy and paste this basic starter templa
 	</html>
 
 You can view a working demo of the boilerplate example here.
-http://blastpad.co/ui/release/beta/vendor/blastpad_ui/example/boilerplate/
+http://blastpad.co/ui/vendor/blastpad_ui/0.0.6/example/boilerplate/index.htm
 
 If you already have an existing file, just add the following code between the `<head>` and `</head>` of your HTML document. This will include the BlastPad UI CSS stylesheet in your document.
 
-`<link href="http://blastpad.co/ui/release/beta/vendor/blastpad_ui/asset/module/css/blastpad_ui.min.css" rel="stylesheet" type="text/css" />`
+`<link href="http://blastpad.co/ui/vendor/blastpad_ui/0.0.6/asset/module/css/blastpad_ui.min.css" rel="stylesheet" type="text/css" />`
 
 ## Self-hosted
 
 If you prefer to self-host the BlastPad UI code instead of linking to it, you can download the code from GitHub.
 Unzip the file and place it in your project directory. Then between the `<head>` and `</head>` of your HTML document, add the following code, replacing the phrase "yourfilepath" with the link to where you placed the blastpad_ui.min.css file.
 
-`<link href="http://yourfilepath/vendor/blastpad_ui/asset/css/blastpad_ui.min.css" rel="stylesheet" type="text/css" />`
+`<link href="http://yourfilepath/vendor/blastpad_ui/0.0.6/asset/css/blastpad_ui.min.css" rel="stylesheet" type="text/css" />`
 
 ## Examples
 
@@ -66,7 +66,7 @@ BlastPad UI comes with some default styling out of the box. These styles include
 
 In case you don't want to use the default styling, it's possible to turn them off. Just use the following code instead:
 
-`<link href="http://blastpad.co/ui/release/beta/asset/css/?mode=extra" rel="stylesheet" type="text/css" />`
+`<link href="http://blastpad.co/ui/asset/css/?mode=extra" rel="stylesheet" type="text/css" />`
 
 
 ## Namespaced classes
@@ -75,12 +75,12 @@ Apart from the default styles, most BlastPad UI classes are prefixed with "bp_" 
 
 If you just want to use the default styling without the extras, add the following code instead:
 
-`<link href="http://blastpad.co/ui/release/beta/asset/css/?mode=default" rel="stylesheet" type="text/css" />`
+`<link href="http://blastpad.co/ui/asset/css/?mode=default" rel="stylesheet" type="text/css" />`
 
 ## Minimal
 
 You can also just pick and choose which modules you want to use.
 
-The modules are in the `blastpad_ui\asset\module\css` directory.
+The modules are in the `asset\module\css` directory.
  
 That's it!
